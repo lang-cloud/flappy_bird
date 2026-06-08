@@ -1,0 +1,12 @@
+FlappyBird Presentation - Generation Cancelled
+
+The automatic PPTX generation feature has been cancelled per user request.
+
+The Markdown source for the presentation is available at:
+
+  DOCS/PRESENTATION.md
+
+If you need a PPTX later, you can:
+- Generate it locally using a tool (pandoc, python-pptx script, or manual conversion), or
+- Ask the maintainer to re-enable generation and produce the PPTX again.
+

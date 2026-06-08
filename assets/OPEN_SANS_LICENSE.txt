@@ -1,0 +1,15 @@
+Open Sans - License & Source
+
+Open Sans is an open-source font family published by Google.
+
+Source:
+https://fonts.google.com/specimen/Open+Sans
+
+Direct file (from Google Fonts GitHub mirror):
+https://github.com/google/fonts/blob/main/apache/opensans/OpenSans-Regular.ttf
+
+License:
+Open Sans is licensed under the SIL Open Font License 1.1 (OFL-1.1).
+Full license text: https://scripts.sil.org/cms/scripts/render_download.php?file_id=OFL.txt
+
+If you redistribute the font or include it in your project release, please include the license file and credit the original authors as required by OFL-1.1.
